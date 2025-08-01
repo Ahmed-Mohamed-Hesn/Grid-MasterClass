@@ -1,0 +1,27 @@
+@media (max-width: 768px) {
+  .page .container {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+    "learn-more"
+    "iphone-6s"
+    "keyboard"
+    "i-mac"
+    "i-cloud"
+    "games"
+    "experience"
+    "twitter"
+    "popular"
+    "vision";
+  }
+  .box-1{
+    flex-direction: row;
+  }
+
+  .box-4{
+    flex-direction: row;
+  }
+  .box-8 .box-contain{
+    width: 80%;
+    height: 200%;
+  }
+}
